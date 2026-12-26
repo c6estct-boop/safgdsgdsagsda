@@ -1,0 +1,1 @@
+window.OZEL_LINK = "https://discord.com/users/1541054427996094575";
